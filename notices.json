@@ -1,0 +1,42 @@
+[
+  {
+    "id": "n_obras_sarasate",
+    "title": "Obras de reurbanización · Paseo de Sarasate",
+    "summary": "Obra iniciada el 7 de enero de 2026 con plazo total estimado de 18 meses (fin previsto: verano de 2027, antes de Sanfermines). Anuladas las paradas de Paseo Sarasate 1 (Fueros), Sarasate 9 (Correos), frente al Parlamento y Navas de Tolosa 5. Habilitadas paradas provisionales en C/ Yanguas y Miranda 1 (L4, L16, N4), Yanguas y Miranda cruce Estella (L8, L10, N2, N7), Plaza de la Constitución / Baluarte (L4) y Avda. San Ignacio 5–7 (L15, N9). Desvíos por C/ José Alonso y Padre Moret.",
+    "affectedLines": ["L3", "L4", "L8", "L9", "L10", "L15", "L16", "N2", "N4", "N7", "N9"],
+    "dateLabel": "Obra activa · fin previsto verano 2027",
+    "severity": "WARNING"
+  },
+  {
+    "id": "n_l9_desvio_upna",
+    "title": "Desvío L9 hacia UPNA (José Alonso y Moret)",
+    "summary": "La línea L9 en sentido UPNA circula por C/ José Alonso, Moret Aita Kalea (Baluarte / El Corte Inglés) y Avda. Conde Oliveto antes de continuar hacia Merindades. En sentido RENFE mantiene paso por Sarasate.",
+    "affectedLines": ["L9"],
+    "dateLabel": "Desvío activo",
+    "severity": "CHANGE"
+  },
+  {
+    "id": "n_linea_a",
+    "title": "Línea A · Conexión Aeropuerto de Pamplona",
+    "summary": "Servicio directo entre Estación RENFE, Centro, Estación de Autobuses y Aeropuerto de Pamplona (Noáin) con frecuencia cada 60 min.",
+    "affectedLines": ["A"],
+    "dateLabel": "Red oficial TUC",
+    "severity": "CHANGE"
+  },
+  {
+    "id": "n_fiestas_auto",
+    "title": "Horarios de festivos y Sanfermines automáticos",
+    "summary": "La app detecta automáticamente Sanfermines, San Saturnino, Día de Navarra, Semana Santa y festivos locales para ajustar tus horarios y alarmas sin que tengas que tocar nada.",
+    "affectedLines": ["Todas"],
+    "dateLabel": "Automático",
+    "severity": "INFO"
+  },
+  {
+    "id": "n_nocturnas",
+    "title": "Servicio nocturno completo (N1–N16)",
+    "summary": "Los horarios de madrugada (después de las 00:00) se calculan automáticamente dentro de la jornada nocturna oficial de la Comarca de Pamplona.",
+    "affectedLines": ["N1–N16"],
+    "dateLabel": "Servicio nocturno",
+    "severity": "INFO"
+  }
+]
