@@ -1,0 +1,40 @@
+name: Sync Official TUC NAP Schedules
+
+on:
+  schedule:
+    # Todos los días a las 05:30 UTC (justo después de la actualización diaria de Infotuc en el NAP a las 04:21)
+    - cron: '30 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-nap:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout releases repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Download & compact official Infotuc NAP GTFS
+        env:
+          NAP_API_KEY: ${{ secrets.NAP_API_KEY }}
+          NAP_FICHERO_ID: '1177'
+        run: python scripts/sync_nap.py
+
+      - name: Commit updated TUC schedules if changed
+        run: |
+          git config user.name "Villavesa Alert Bot"
+          git config user.email "bot@villavesa-alert.local"
+          git add latest_tuc_gtfs.zip latest_route_shapes.json sync_meta.json
+          if git diff --cached --quiet; then
+            echo "No schedule changes today."
+          else
+            git commit -m "Auto-sync horarios oficiales TUC desde NAP ($(date -u +%Y-%m-%d))"
+            git push
+          fi
