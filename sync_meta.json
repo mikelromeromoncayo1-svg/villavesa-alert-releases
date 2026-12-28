@@ -1,12 +1,12 @@
 {
-    "source":  "NAP Ministerio de Transportes · Infotuc (ficheroId=1177)",
-    "gtfsUrl":  "https://raw.githubusercontent.com/mikelromeromoncayo1-svg/villavesa-alert-releases/main/latest_tuc_gtfs.zip",
-    "trips":  10992,
-    "version":  20261227,
-    "stopTimes":  230005,
-    "routes":  41,
-    "shapesUrl":  "https://raw.githubusercontent.com/mikelromeromoncayo1-svg/villavesa-alert-releases/main/latest_route_shapes.json",
-    "stops":  564,
-    "updatedAtUtc":  "2026-12-27T19:08:43Z",
-    "shapes":  79
+  "version": 20261228,
+  "updatedAtUtc": "2026-12-28T14:44:05Z",
+  "source": "NAP Ministerio de Transportes \u00b7 Infotuc (ficheroId=1177)",
+  "routes": 41,
+  "stops": 564,
+  "trips": 10989,
+  "stopTimes": 229996,
+  "shapes": 79,
+  "gtfsUrl": "https://raw.githubusercontent.com/mikelromeromoncayo1-svg/villavesa-alert-releases/main/latest_tuc_gtfs.zip",
+  "shapesUrl": "https://raw.githubusercontent.com/mikelromeromoncayo1-svg/villavesa-alert-releases/main/latest_route_shapes.json"
 }
