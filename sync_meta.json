@@ -1,11 +1,11 @@
 {
-  "version": 20261229,
-  "updatedAtUtc": "2026-12-29T13:51:22Z",
+  "version": 20261230,
+  "updatedAtUtc": "2026-12-30T13:03:47Z",
   "source": "NAP Ministerio de Transportes \u00b7 Infotuc (ficheroId=1177)",
   "routes": 41,
   "stops": 564,
-  "trips": 10989,
-  "stopTimes": 229996,
+  "trips": 11174,
+  "stopTimes": 233650,
   "shapes": 79,
   "gtfsUrl": "https://raw.githubusercontent.com/mikelromeromoncayo1-svg/villavesa-alert-releases/main/latest_tuc_gtfs.zip",
   "shapesUrl": "https://raw.githubusercontent.com/mikelromeromoncayo1-svg/villavesa-alert-releases/main/latest_route_shapes.json"
